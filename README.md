@@ -15,7 +15,7 @@ her adım ayrı bir commit olarak geliştirildi.
 ## Kurulum
 
 ```bash
-git clone https://github.com/KULLANICI_ADIN/stock-price-prediction-pytorch.git
+git clone https://github.com/erenbezgin/stock-price-prediction-pytorch.git
 cd stock-price-prediction-pytorch
 python -m venv .venv
 .venv\Scripts\activate          # Windows
